@@ -1,0 +1,6 @@
+yfinance
+pandas
+flask
+requests
+python-dotenv
+gunicorn
